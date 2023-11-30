@@ -1,5 +1,3 @@
-# Roadmap of Smeepy
-
 Current Version: `0.0.1 Pre-Alpha`
 
 Updated: `30 Nov 2023`
